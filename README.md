@@ -11,9 +11,9 @@ X: @dboycht
 
 ## Featured Projects
 
-[![ClaudeCodeHub](https://img.shields.io/badge/ClaudeCodeHub-Claude%20session%20manager-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/dboycht/ClaudeCodeHub)
-[![font-snatcher](https://img.shields.io/badge/font--snatcher-Web%20font%20detection-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://github.com/dboycht/font-snatcher)
 [![ds-usage-export](https://img.shields.io/badge/ds--usage--export-DeepSeek%20usage%20export-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/dboycht/ds-usage-export)
+[![frame-meter](https://img.shields.io/badge/frame--meter-FPS%20overlay-239120?style=flat-square&logo=csharp&logoColor=white)](https://github.com/dboycht/frame-meter)
+[![caret-type](https://img.shields.io/badge/caret--type-TSF%20input%20prototype-239120?style=flat-square&logo=csharp&logoColor=white)](https://github.com/dboycht/caret-type)
 
 ## Tech Stack
 
@@ -38,19 +38,20 @@ X: @dboycht
 
 | Category | Project | Description | Language |
 | --- | --- | --- | --- |
-| AI Coding Ecosystem | [ClaudeCodeHub](https://github.com/dboycht/ClaudeCodeHub) | A session manager for Claude with persistent conversation storage and context control | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
 | AI Coding Ecosystem | [ds-usage-export](https://github.com/dboycht/ds-usage-export) | Export DeepSeek platform usage data (tokens & costs) beyond the 30-day UI limit | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
 | System & Efficiency Tools | [ToolboxPanel](https://github.com/dboycht/ToolboxPanel) | Tool and shortcut management panel | ![C%23](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
 | System & Efficiency Tools | [NewMenuManager](https://github.com/dboycht/NewMenuManager) | Windows right-click new file menu manager | ![C%23](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
 | System & Efficiency Tools | [pswd](https://github.com/dboycht/pswd) | Password manager | ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) |
+| System & Efficiency Tools | [frame-meter](https://github.com/dboycht/frame-meter) | Configurable desktop performance overlay for Windows game FPS (C#) | ![C%23](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
+| System & Efficiency Tools | [caret-type](https://github.com/dboycht/caret-type) | CaretType Windows TSF input method prototype (C#) | ![C%23](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
+| System & Efficiency Tools | [task-planner](https://github.com/dboycht/task-planner) | Android task planner with automatic system-calendar sync and due-date reminders | ![Kotlin](https://img.shields.io/badge/Kotlin-A97BFF?style=flat-square&logo=kotlin&logoColor=white) |
 | System & Efficiency Tools | [IconConverter](https://github.com/dboycht/IconConverter) | PNG to ICO, add ICO to EXE | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) |
-| System & Efficiency Tools | [keyforge](https://github.com/dboycht/keyforge) | Turn an Android phone into a Bluetooth HID keyboard for iPad / PC / TV — no root required | ![Kotlin](https://img.shields.io/badge/Kotlin-A97BFF?style=flat-square&logo=kotlin&logoColor=white) |
-| System & Efficiency Tools | [colorlens](https://github.com/dboycht/colorlens) | Color-blind assistant with photo color picking, two-point comparison and color-vision simulation | ![Kotlin](https://img.shields.io/badge/Kotlin-A97BFF?style=flat-square&logo=kotlin&logoColor=white) |
 | Voice & Multimedia | [hostvoice](https://github.com/dboycht/hostvoice) | Main speaker identification and background voice suppression | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| Learning & Showcase | [learn-helper](https://github.com/dboycht/learn-helper) | Native Win32 + Python course-playback automation tool (technical research use) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
 | Learning & Showcase | [phasor-lab](https://github.com/dboycht/phasor-lab) | Phasor calculator for AC circuits with multi-form input, live phasor diagram and GeoGebra-style UI | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
-| Campus & Life | [NUAA-Snatcher](https://github.com/dboycht/NUAA-Snatcher) | NUAA course enrollment script | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| Learning & Showcase | [cet-vocab-trainer](https://github.com/dboycht/cet-vocab-trainer) | CET-4/6 vocabulary trainer: offline web app + Android, objective quizzes and spaced repetition | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| Learning & Showcase | [learn-helper](https://github.com/dboycht/learn-helper) | Native Win32 + Python course-playback automation tool (technical research use) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
 | Campus & Life | [totoro-heaven](https://github.com/dboycht/totoro-heaven) | A cozy web mini-game inspired by Chrome's offline dinosaur | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
+| Campus & Life | [nuaa-phyexp-lab](https://github.com/dboycht/nuaa-phyexp-lab) | Data research on NUAA physics lab center and booking system, with seat monitoring and auto-booking tools | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
 
 Full list: [Repositories](https://github.com/dboycht?tab=repositories)
 
